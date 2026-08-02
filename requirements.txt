@@ -1,0 +1,9 @@
+numpy
+opencv-python
+scikit-learn
+onnxruntime-directml
+insightface
+pillow
+pillow-heif
+tqdm
+paramiko

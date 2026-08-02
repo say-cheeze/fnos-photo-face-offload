@@ -1,0 +1,66 @@
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+config.local.json
+appsettings.local.json
+signer.local.mjs
+
+# Private NAS data
+data/*
+!data/.gitkeep
+models/*
+!models/.gitkeep
+outputs/*
+!outputs/.gitkeep
+logs/*
+!logs/.gitkeep
+
+# Photos, previews, embeddings, databases
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.jsonl
+*.npy
+*.npz
+*.pkl
+*.jpg
+*.jpeg
+*.png
+*.heic
+*.webp
+*.mp4
+*.mov
+*.zip
+
+# Keep public samples
+!samples/**/*.jsonl
+!samples/**/*.md
+!samples/**/.gitkeep
+!docs/**/*.md
+!docs/**/.gitkeep
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.dml_deps/
+.face_deps/
+.pydeps/
+
+# .NET launcher
+dist/
+dist-ui/
+release/
+launcher/**/bin/
+launcher/**/obj/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

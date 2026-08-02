@@ -1,0 +1,27 @@
+{
+  "nas": {
+    "host": "192.0.2.10",
+    "photosPort": 5666,
+    "smbShare": "\\\\NAS-EXAMPLE\\Photos",
+    "sshHost": "192.0.2.10",
+    "sshPort": 22,
+    "sshUser": "admin"
+  },
+  "paths": {
+    "photoIndex": "data/photos.example.jsonl",
+    "modelRoot": "models",
+    "outputDir": "outputs/example-run"
+  },
+  "faceRecognition": {
+    "modelName": "face-model-1.0.1",
+    "providers": [
+      "DmlExecutionProvider",
+      "CPUExecutionProvider"
+    ],
+    "detSize": 640,
+    "detThreshold": 0.45,
+    "clusterMethod": "online",
+    "onlineThreshold": 0.64,
+    "clusterMinSamples": 5
+  }
+}
